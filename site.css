@@ -1,0 +1,60 @@
+/* Wobble Bunch web pages: same paper, ink and wobbly cards as the game. No web fonts, no scripts, nothing loaded from other sites. */
+:root{
+  --ink:#2a2235;--paper:#f4e4c1;--card:#fffdf6;--tom:#ff5a4e;--mus:#ffc233;--teal:#3fcfb4;
+  --hand:"Marker Felt","Chalkboard SE","Segoe Print","Comic Sans MS",cursive;
+  --body:"Chalkboard SE",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);font:17px/1.55 var(--body);
+  background:var(--paper) radial-gradient(rgba(42,34,53,.13) 1.2px,transparent 1.4px) 0 0/22px 22px}
+.wrap{max-width:740px;margin:0 auto;padding:22px 18px 44px}
+
+header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+header a.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+header img{width:58px;height:58px;border-radius:14px;border:2.5px solid var(--ink);box-shadow:3px 4px 0 var(--ink);display:block}
+.logo{font-family:var(--hand);font-size:25px;letter-spacing:1px;line-height:1.02;transform:rotate(-2deg);
+  text-shadow:-1.5px -1.5px 0 var(--ink),1.5px -1.5px 0 var(--ink),-1.5px 1.5px 0 var(--ink),1.5px 1.5px 0 var(--ink),3px 4px 0 var(--ink)}
+.logo b{display:block;color:var(--tom);font-weight:400}
+.logo i{display:block;color:var(--mus);font-style:normal}
+nav{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+nav a{font-family:var(--hand);font-size:17px;color:var(--ink);text-decoration:none;background:var(--card);
+  border:2.5px solid var(--ink);border-radius:14px 17px 13px 18px / 17px 13px 18px 14px;padding:5px 13px;box-shadow:2px 3px 0 var(--ink)}
+nav a[aria-current]{background:var(--mus)}
+nav a:hover{background:var(--teal)}
+
+main{background:var(--card);border:3px solid var(--ink);border-radius:24px 28px 22px 30px / 28px 22px 30px 24px;
+  box-shadow:6px 7px 0 var(--mus);padding:24px 24px 28px}
+h1{font-family:var(--hand);font-weight:400;font-size:34px;line-height:1.12;margin:0 0 6px;letter-spacing:.5px}
+h2{font-family:var(--hand);font-weight:400;font-size:23px;line-height:1.2;margin:30px 0 6px;color:var(--tom);letter-spacing:.5px}
+h3{font-size:17.5px;margin:20px 0 2px}
+p{margin:8px 0}
+ul{margin:8px 0;padding-left:22px}
+li{margin:4px 0}
+a{color:var(--ink);text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:var(--tom)}
+a:hover{background:var(--mus)}
+a:focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:4px}
+.sub{font-size:15px;opacity:.75;margin:0 0 14px}
+.lead{font-size:19px}
+.note{background:#fff3cf;border:2.5px dashed var(--ink);border-radius:16px 19px 15px 20px / 19px 15px 20px 16px;padding:12px 16px;margin:16px 0}
+.mail{font-family:var(--hand);font-size:21px;word-break:break-word}
+
+.hero{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.hero img{width:150px;height:150px;border-radius:34px;border:3px solid var(--ink);box-shadow:5px 6px 0 var(--ink);flex:none}
+.hero div{flex:1;min-width:240px}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:6px 4px 14px;margin:20px -4px 0;scroll-snap-type:x proximity}
+.shots img{width:210px;height:auto;flex:none;border:3px solid var(--ink);border-radius:20px;box-shadow:4px 5px 0 var(--ink);scroll-snap-align:start;background:var(--paper)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:14px 0 0}
+.tags li{margin:0;border:2.5px solid var(--ink);border-radius:13px 16px 12px 17px / 16px 12px 17px 13px;padding:3px 12px;background:var(--paper);font-size:15.5px}
+
+footer{margin-top:26px;font-size:15px;text-align:center}
+footer a{margin:0 6px}
+
+@media (max-width:520px){
+  body{font-size:16.5px}
+  main{padding:18px 16px 22px}
+  h1{font-size:29px}
+  nav{margin-left:0;width:100%}
+  .hero img{width:120px;height:120px;border-radius:28px}
+}
+@media print{body{background:#fff}main{box-shadow:none}nav{display:none}}
