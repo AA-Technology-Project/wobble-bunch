@@ -56,5 +56,6 @@ footer a{margin:0 6px}
   h1{font-size:29px}
   nav{margin-left:0;width:100%}
   .hero img{width:120px;height:120px;border-radius:28px}
+  .mail{font-size:15.5px}
 }
 @media print{body{background:#fff}main{box-shadow:none}nav{display:none}}
